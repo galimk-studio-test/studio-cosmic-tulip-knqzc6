@@ -3,9 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Studio One</title>
+  <title>Studio Two</title>
   <link rel="stylesheet" href="./src/styles.css">
+  <style>
+    #widget h1 { color: var(--color-destructive); }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) #widget h1 { color: color-mix(in srgb, var(--color-destructive) 64%, var(--color-primary)); }
+    }
+    [data-theme="dark"] #widget h1 { color: color-mix(in srgb, var(--color-destructive) 64%, var(--color-primary)); }
+  </style>
   <script type="module" src="./src/main.js"></script>
 </head>
-<body><main id="widget"><h1>Studio One</h1></main></body>
+<body><main id="widget"><h1>Studio Two</h1></main></body>
 </html>
